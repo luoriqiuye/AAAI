@@ -1,0 +1,89 @@
+{
+  "clip_id": "Clip_011",
+  "prompt": "A stable outdoor world combining a residential gate and a sunset neighborhood, with stone walls, an iron gate, gray pavement, and a distant city skyline; the core character elements are an orange kitten and a blue robot cat, with a warm quiet color tone.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable outdoor world combining a residential gate and a sunset neighborhood, with stone walls, an iron gate, gray pavement, and a distant city skyline; the core character elements are an orange kitten and a blue robot cat, with a warm quiet color tone.",
+      "seed": 11043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_011",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_011/frame_0001.png",
+      "source_image_name": "Clip_011__小咪1.png",
+      "source_json_name": "Clip_011__小咪1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable outdoor world combining a residential gate and a sunset neighborhood, with stone walls, an iron gate, gray pavement, and a distant city skyline; the core character elements are an orange kitten and a blue robot cat, with a warm quiet color tone.",
+      "seed": 11044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_011",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_011/frame_0002.png",
+      "source_image_name": "Clip_011__小咪2.png",
+      "source_json_name": "Clip_011__小咪2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable outdoor world combining a residential gate and a sunset neighborhood, with stone walls, an iron gate, gray pavement, and a distant city skyline; the core character elements are an orange kitten and a blue robot cat, with a warm quiet color tone.",
+      "seed": 11045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_011",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_011/frame_0003.png",
+      "source_image_name": "Clip_011__小咪3.png",
+      "source_json_name": "Clip_011__小咪3.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable outdoor world combining a residential gate and a sunset neighborhood, with stone walls, an iron gate, gray pavement, and a distant city skyline; the core character elements are an orange kitten and a blue robot cat, with a warm quiet color tone.",
+      "seed": 11046,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_011",
+      "frame_index": 4,
+      "output_path": "outputs/gen_images/Clip_011/frame_0004.png",
+      "source_image_name": "Clip_011__小咪4.png",
+      "source_json_name": "Clip_011__小咪4.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable outdoor world combining a residential gate and a sunset neighborhood, with stone walls, an iron gate, gray pavement, and a distant city skyline; the core character elements are an orange kitten and a blue robot cat, with a warm quiet color tone.",
+      "seed": 11047,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_011",
+      "frame_index": 5,
+      "output_path": "outputs/gen_images/Clip_011/frame_0005.png",
+      "source_image_name": "Clip_011__小咪5.png",
+      "source_json_name": "Clip_011__小咪5.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable outdoor world combining a residential gate and a sunset neighborhood, with stone walls, an iron gate, gray pavement, and a distant city skyline; the core character elements are an orange kitten and a blue robot cat, with a warm quiet color tone.",
+      "seed": 11048,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_011",
+      "frame_index": 6,
+      "output_path": "outputs/gen_images/Clip_011/frame_0006.png",
+      "source_image_name": "Clip_011__小咪7.png",
+      "source_json_name": "Clip_011__小咪7.json"
+    }
+  ]
+}

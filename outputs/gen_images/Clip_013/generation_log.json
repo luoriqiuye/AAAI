@@ -1,0 +1,63 @@
+{
+  "clip_id": "Clip_013",
+  "prompt": "Nobita's Japanese-style room with green flooring, piles of books and clutter on the left, scattered papers, toys, and small objects on the floor, a blue cushion and orange box on the right, and a closet, sliding door, and ceiling lamp in the background.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's Japanese-style room with green flooring, piles of books and clutter on the left, scattered papers, toys, and small objects on the floor, a blue cushion and orange box on the right, and a closet, sliding door, and ceiling lamp in the background.",
+      "seed": 13043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_013",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_013/frame_0001.png",
+      "source_image_name": "Clip_013__房间1.png",
+      "source_json_name": "Clip_013__房间1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's Japanese-style room with green flooring, piles of books and clutter on the left, scattered papers, toys, and small objects on the floor, a blue cushion and orange box on the right, and a closet, sliding door, and ceiling lamp in the background.",
+      "seed": 13044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_013",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_013/frame_0002.png",
+      "source_image_name": "Clip_013__房间2.png",
+      "source_json_name": "Clip_013__房间2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's Japanese-style room with green flooring, piles of books and clutter on the left, scattered papers, toys, and small objects on the floor, a blue cushion and orange box on the right, and a closet, sliding door, and ceiling lamp in the background.",
+      "seed": 13045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_013",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_013/frame_0003.png",
+      "source_image_name": "Clip_013__房间3.png",
+      "source_json_name": "Clip_013__房间3.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's Japanese-style room with green flooring, piles of books and clutter on the left, scattered papers, toys, and small objects on the floor, a blue cushion and orange box on the right, and a closet, sliding door, and ceiling lamp in the background.",
+      "seed": 13046,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_013",
+      "frame_index": 4,
+      "output_path": "outputs/gen_images/Clip_013/frame_0004.png",
+      "source_image_name": "Clip_013__房间4.png",
+      "source_json_name": "Clip_013__房间4.json"
+    }
+  ]
+}

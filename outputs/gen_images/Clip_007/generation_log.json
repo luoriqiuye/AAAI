@@ -1,0 +1,50 @@
+{
+  "clip_id": "Clip_007",
+  "prompt": "An empty classroom after school, with a blue-gray floor, neatly arranged desks and chairs, a blackboard, notices, and windows on the wall; the core objects are a broom and green dustpan in a quiet stable 2D anime school setting.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "An empty classroom after school, with a blue-gray floor, neatly arranged desks and chairs, a blackboard, notices, and windows on the wall; the core objects are a broom and green dustpan in a quiet stable 2D anime school setting.",
+      "seed": 7043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_007",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_007/frame_0001.png",
+      "source_image_name": "Clip_007__垃圾桶1.png",
+      "source_json_name": "Clip_007__垃圾桶1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "An empty classroom after school, with a blue-gray floor, neatly arranged desks and chairs, a blackboard, notices, and windows on the wall; the core objects are a broom and green dustpan in a quiet stable 2D anime school setting.",
+      "seed": 7044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_007",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_007/frame_0002.png",
+      "source_image_name": "Clip_007__垃圾桶2.png",
+      "source_json_name": "Clip_007__垃圾桶2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "An empty classroom after school, with a blue-gray floor, neatly arranged desks and chairs, a blackboard, notices, and windows on the wall; the core objects are a broom and green dustpan in a quiet stable 2D anime school setting.",
+      "seed": 7045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_007",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_007/frame_0003.png",
+      "source_image_name": "Clip_007__垃圾桶3.png",
+      "source_json_name": "Clip_007__垃圾桶3.json"
+    }
+  ]
+}

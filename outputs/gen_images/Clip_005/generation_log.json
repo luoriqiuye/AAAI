@@ -1,0 +1,37 @@
+{
+  "clip_id": "Clip_005",
+  "prompt": "A Japanese-style room with green flooring and pale walls; the central object is a dark brown rectangular ninja tool tied with a red cord, shown in a stable close-up prop composition with simple 2D anime texture.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A Japanese-style room with green flooring and pale walls; the central object is a dark brown rectangular ninja tool tied with a red cord, shown in a stable close-up prop composition with simple 2D anime texture.",
+      "seed": 5043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_005",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_005/frame_0001.png",
+      "source_image_name": "Clip_005__疾风1.png",
+      "source_json_name": "Clip_005__疾风1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A Japanese-style room with green flooring and pale walls; the central object is a dark brown rectangular ninja tool tied with a red cord, shown in a stable close-up prop composition with simple 2D anime texture.",
+      "seed": 5044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_005",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_005/frame_0002.png",
+      "source_image_name": "Clip_005__疾风2.png",
+      "source_json_name": "Clip_005__疾风2.json"
+    }
+  ]
+}

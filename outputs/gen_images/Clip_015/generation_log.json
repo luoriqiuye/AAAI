@@ -1,0 +1,63 @@
+{
+  "clip_id": "Clip_015",
+  "prompt": "Nobita's room floor with green flooring and pale sliding doors in the background; the central object is a cylindrical can of dramatic gas with star patterns and red-white coloring, with characters as static references in a stable exaggerated anime prop scene.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring and pale sliding doors in the background; the central object is a cylindrical can of dramatic gas with star patterns and red-white coloring, with characters as static references in a stable exaggerated anime prop scene.",
+      "seed": 15043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_015",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_015/frame_0001.png",
+      "source_image_name": "Clip_015__瓦斯1.png",
+      "source_json_name": "Clip_015__瓦斯1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring and pale sliding doors in the background; the central object is a cylindrical can of dramatic gas with star patterns and red-white coloring, with characters as static references in a stable exaggerated anime prop scene.",
+      "seed": 15044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_015",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_015/frame_0002.png",
+      "source_image_name": "Clip_015__瓦斯2.png",
+      "source_json_name": "Clip_015__瓦斯2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring and pale sliding doors in the background; the central object is a cylindrical can of dramatic gas with star patterns and red-white coloring, with characters as static references in a stable exaggerated anime prop scene.",
+      "seed": 15045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_015",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_015/frame_0003.png",
+      "source_image_name": "Clip_015__瓦斯3.png",
+      "source_json_name": "Clip_015__瓦斯3.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring and pale sliding doors in the background; the central object is a cylindrical can of dramatic gas with star patterns and red-white coloring, with characters as static references in a stable exaggerated anime prop scene.",
+      "seed": 15046,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_015",
+      "frame_index": 4,
+      "output_path": "outputs/gen_images/Clip_015/frame_0004.png",
+      "source_image_name": "Clip_015__瓦斯4.png",
+      "source_json_name": "Clip_015__瓦斯4.json"
+    }
+  ]
+}

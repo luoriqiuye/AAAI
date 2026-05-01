@@ -1,0 +1,50 @@
+{
+  "clip_id": "Clip_016",
+  "prompt": "A nighttime toy shop window on a blue-toned street; inside the warmly lit display are a Christmas tree, rabbit doll, bear doll, soccer ball, model airplane, and toy car, forming a stable warm-cool contrast in 2D anime style.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A nighttime toy shop window on a blue-toned street; inside the warmly lit display are a Christmas tree, rabbit doll, bear doll, soccer ball, model airplane, and toy car, forming a stable warm-cool contrast in 2D anime style.",
+      "seed": 16043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_016",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_016/frame_0001.png",
+      "source_image_name": "Clip_016__橱柜2.png",
+      "source_json_name": "Clip_016__橱柜2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A nighttime toy shop window on a blue-toned street; inside the warmly lit display are a Christmas tree, rabbit doll, bear doll, soccer ball, model airplane, and toy car, forming a stable warm-cool contrast in 2D anime style.",
+      "seed": 16044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_016",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_016/frame_0002.png",
+      "source_image_name": "Clip_016__橱柜3.png",
+      "source_json_name": "Clip_016__橱柜3.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A nighttime toy shop window on a blue-toned street; inside the warmly lit display are a Christmas tree, rabbit doll, bear doll, soccer ball, model airplane, and toy car, forming a stable warm-cool contrast in 2D anime style.",
+      "seed": 16045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_016",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_016/frame_0003.png",
+      "source_image_name": "Clip_016__橱柜4.png",
+      "source_json_name": "Clip_016__橱柜4.json"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "clip_id": "Clip_009",
+  "prompt": "Nobita's room floor with green flooring, a desk, chair, drawers, and pale walls in the background; the central object is a pudding cake on a white plate, with a dark caramel top, in a static prop-centered composition.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring, a desk, chair, drawers, and pale walls in the background; the central object is a pudding cake on a white plate, with a dark caramel top, in a static prop-centered composition.",
+      "seed": 9043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_009",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_009/frame_0001.png",
+      "source_image_name": "Clip_009__蛋糕1.png",
+      "source_json_name": "Clip_009__蛋糕1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring, a desk, chair, drawers, and pale walls in the background; the central object is a pudding cake on a white plate, with a dark caramel top, in a static prop-centered composition.",
+      "seed": 9044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_009",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_009/frame_0002.png",
+      "source_image_name": "Clip_009__蛋糕2.png",
+      "source_json_name": "Clip_009__蛋糕2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring, a desk, chair, drawers, and pale walls in the background; the central object is a pudding cake on a white plate, with a dark caramel top, in a static prop-centered composition.",
+      "seed": 9045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_009",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_009/frame_0003.png",
+      "source_image_name": "Clip_009__蛋糕4.png",
+      "source_json_name": "Clip_009__蛋糕4.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring, a desk, chair, drawers, and pale walls in the background; the central object is a pudding cake on a white plate, with a dark caramel top, in a static prop-centered composition.",
+      "seed": 9046,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_009",
+      "frame_index": 4,
+      "output_path": "outputs/gen_images/Clip_009/frame_0004.png",
+      "source_image_name": "Clip_009__蛋糕5.png",
+      "source_json_name": "Clip_009__蛋糕5.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring, a desk, chair, drawers, and pale walls in the background; the central object is a pudding cake on a white plate, with a dark caramel top, in a static prop-centered composition.",
+      "seed": 9047,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_009",
+      "frame_index": 5,
+      "output_path": "outputs/gen_images/Clip_009/frame_0005.png",
+      "source_image_name": "Clip_009__蛋糕6.png",
+      "source_json_name": "Clip_009__蛋糕6.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's room floor with green flooring, a desk, chair, drawers, and pale walls in the background; the central object is a pudding cake on a white plate, with a dark caramel top, in a static prop-centered composition.",
+      "seed": 9048,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_009",
+      "frame_index": 6,
+      "output_path": "outputs/gen_images/Clip_009/frame_0006.png",
+      "source_image_name": "Clip_009__蛋糕7.png",
+      "source_json_name": "Clip_009__蛋糕7.json"
+    }
+  ]
+}

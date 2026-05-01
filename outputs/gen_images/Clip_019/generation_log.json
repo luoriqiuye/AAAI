@@ -1,0 +1,63 @@
+{
+  "clip_id": "Clip_019",
+  "prompt": "Nobita's study room scene with green flooring, a desk, green chair, drawers, and pale walls; the core objects are a slice of white memory bread and an open textbook, with the bread shaped like a piece of toast, in a bright 2D anime style.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's study room scene with green flooring, a desk, green chair, drawers, and pale walls; the core objects are a slice of white memory bread and an open textbook, with the bread shaped like a piece of toast, in a bright 2D anime style.",
+      "seed": 19043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_019",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_019/frame_0001.png",
+      "source_image_name": "Clip_019__面包1.png",
+      "source_json_name": "Clip_019__面包1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's study room scene with green flooring, a desk, green chair, drawers, and pale walls; the core objects are a slice of white memory bread and an open textbook, with the bread shaped like a piece of toast, in a bright 2D anime style.",
+      "seed": 19044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_019",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_019/frame_0002.png",
+      "source_image_name": "Clip_019__面包2.png",
+      "source_json_name": "Clip_019__面包2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's study room scene with green flooring, a desk, green chair, drawers, and pale walls; the core objects are a slice of white memory bread and an open textbook, with the bread shaped like a piece of toast, in a bright 2D anime style.",
+      "seed": 19045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_019",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_019/frame_0003.png",
+      "source_image_name": "Clip_019__面包3.png",
+      "source_json_name": "Clip_019__面包3.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "Nobita's study room scene with green flooring, a desk, green chair, drawers, and pale walls; the core objects are a slice of white memory bread and an open textbook, with the bread shaped like a piece of toast, in a bright 2D anime style.",
+      "seed": 19046,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_019",
+      "frame_index": 4,
+      "output_path": "outputs/gen_images/Clip_019/frame_0004.png",
+      "source_image_name": "Clip_019__面包4.png",
+      "source_json_name": "Clip_019__面包4.json"
+    }
+  ]
+}

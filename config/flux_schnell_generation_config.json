@@ -1,0 +1,20 @@
+{
+  "dataset_dir": "dataset_v0.1",
+  "prompts_csv": "dataset_v0.1/prompts.csv",
+  "clips_meta": "dataset_v0.1/clip_meta.json",
+  "output_dir": "outputs_flux_schnell",
+  "model_mode": "diffusers",
+  "model_name": "black-forest-labs/FLUX.1-schnell",
+  "seed": 42,
+  "width": 768,
+  "height": 768,
+  "num_inference_steps": 4,
+  "guidance_scale": 0.0,
+  "max_sequence_length": 256,
+  "variant": null,
+  "cache_dir": "D:/huggingface/hub",
+  "dtype": "bfloat16",
+  "cpu_offload": "model",
+  "local_files_only": false,
+  "use_safetensors": true
+}

@@ -1,0 +1,878 @@
+{
+  "dataset_dir": "dataset_v0.1",
+  "processed_dir": "dataset_v0.1/annotations_processed",
+  "image_dir": "dataset_v0.1/images",
+  "clip_count": 20,
+  "clips": [
+    {
+      "clip_id": "Clip_001",
+      "clip_index": 1,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "坐垫1",
+          "image_name": "Clip_001__坐垫1.png",
+          "json_name": "Clip_001__坐垫1.json",
+          "image_path": "dataset_v0.1/images/Clip_001__坐垫1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_001__坐垫1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "坐垫2",
+          "image_name": "Clip_001__坐垫2.png",
+          "json_name": "Clip_001__坐垫2.json",
+          "image_path": "dataset_v0.1/images/Clip_001__坐垫2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_001__坐垫2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "坐垫3",
+          "image_name": "Clip_001__坐垫3.png",
+          "json_name": "Clip_001__坐垫3.json",
+          "image_path": "dataset_v0.1/images/Clip_001__坐垫3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_001__坐垫3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "坐垫4",
+          "image_name": "Clip_001__坐垫4.png",
+          "json_name": "Clip_001__坐垫4.json",
+          "image_path": "dataset_v0.1/images/Clip_001__坐垫4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_001__坐垫4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_002",
+      "clip_index": 2,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "时间表时钟1",
+          "image_name": "Clip_002__时间表时钟1.png",
+          "json_name": "Clip_002__时间表时钟1.json",
+          "image_path": "dataset_v0.1/images/Clip_002__时间表时钟1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_002__时间表时钟1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "时间表时钟2",
+          "image_name": "Clip_002__时间表时钟2.png",
+          "json_name": "Clip_002__时间表时钟2.json",
+          "image_path": "dataset_v0.1/images/Clip_002__时间表时钟2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_002__时间表时钟2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "钟3",
+          "image_name": "Clip_002__钟3.png",
+          "json_name": "Clip_002__钟3.json",
+          "image_path": "dataset_v0.1/images/Clip_002__钟3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_002__钟3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "时间表时钟4",
+          "image_name": "Clip_002__时间表时钟4.png",
+          "json_name": "Clip_002__时间表时钟4.json",
+          "image_path": "dataset_v0.1/images/Clip_002__时间表时钟4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_002__时间表时钟4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_003",
+      "clip_index": 3,
+      "frame_count": 2,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "水上步行之术1",
+          "image_name": "Clip_003__水上步行之术1.png",
+          "json_name": "Clip_003__水上步行之术1.json",
+          "image_path": "dataset_v0.1/images/Clip_003__水上步行之术1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_003__水上步行之术1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "水上步行之术2",
+          "image_name": "Clip_003__水上步行之术2.png",
+          "json_name": "Clip_003__水上步行之术2.json",
+          "image_path": "dataset_v0.1/images/Clip_003__水上步行之术2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_003__水上步行之术2.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_004",
+      "clip_index": 4,
+      "frame_count": 2,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "天狗1",
+          "image_name": "Clip_004__天狗1.png",
+          "json_name": "Clip_004__天狗1.json",
+          "image_path": "dataset_v0.1/images/Clip_004__天狗1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_004__天狗1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "天狗2",
+          "image_name": "Clip_004__天狗2.png",
+          "json_name": "Clip_004__天狗2.json",
+          "image_path": "dataset_v0.1/images/Clip_004__天狗2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_004__天狗2.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_005",
+      "clip_index": 5,
+      "frame_count": 2,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "疾风1",
+          "image_name": "Clip_005__疾风1.png",
+          "json_name": "Clip_005__疾风1.json",
+          "image_path": "dataset_v0.1/images/Clip_005__疾风1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_005__疾风1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "疾风2",
+          "image_name": "Clip_005__疾风2.png",
+          "json_name": "Clip_005__疾风2.json",
+          "image_path": "dataset_v0.1/images/Clip_005__疾风2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_005__疾风2.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_006",
+      "clip_index": 6,
+      "frame_count": 3,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "忍者卷轴1",
+          "image_name": "Clip_006__忍者卷轴1.png",
+          "json_name": "Clip_006__忍者卷轴1.json",
+          "image_path": "dataset_v0.1/images/Clip_006__忍者卷轴1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_006__忍者卷轴1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "忍者卷轴2",
+          "image_name": "Clip_006__忍者卷轴2.png",
+          "json_name": "Clip_006__忍者卷轴2.json",
+          "image_path": "dataset_v0.1/images/Clip_006__忍者卷轴2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_006__忍者卷轴2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "忍者卷轴3",
+          "image_name": "Clip_006__忍者卷轴3.png",
+          "json_name": "Clip_006__忍者卷轴3.json",
+          "image_path": "dataset_v0.1/images/Clip_006__忍者卷轴3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_006__忍者卷轴3.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_007",
+      "clip_index": 7,
+      "frame_count": 3,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "垃圾桶1",
+          "image_name": "Clip_007__垃圾桶1.png",
+          "json_name": "Clip_007__垃圾桶1.json",
+          "image_path": "dataset_v0.1/images/Clip_007__垃圾桶1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_007__垃圾桶1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "垃圾桶2",
+          "image_name": "Clip_007__垃圾桶2.png",
+          "json_name": "Clip_007__垃圾桶2.json",
+          "image_path": "dataset_v0.1/images/Clip_007__垃圾桶2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_007__垃圾桶2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "垃圾桶3",
+          "image_name": "Clip_007__垃圾桶3.png",
+          "json_name": "Clip_007__垃圾桶3.json",
+          "image_path": "dataset_v0.1/images/Clip_007__垃圾桶3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_007__垃圾桶3.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_008",
+      "clip_index": 8,
+      "frame_count": 6,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "牛仔1",
+          "image_name": "Clip_008__牛仔1.png",
+          "json_name": "Clip_008__牛仔1.json",
+          "image_path": "dataset_v0.1/images/Clip_008__牛仔1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_008__牛仔1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "牛仔2",
+          "image_name": "Clip_008__牛仔2.png",
+          "json_name": "Clip_008__牛仔2.json",
+          "image_path": "dataset_v0.1/images/Clip_008__牛仔2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_008__牛仔2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "牛仔3",
+          "image_name": "Clip_008__牛仔3.png",
+          "json_name": "Clip_008__牛仔3.json",
+          "image_path": "dataset_v0.1/images/Clip_008__牛仔3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_008__牛仔3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "牛仔4",
+          "image_name": "Clip_008__牛仔4.png",
+          "json_name": "Clip_008__牛仔4.json",
+          "image_path": "dataset_v0.1/images/Clip_008__牛仔4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_008__牛仔4.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 5,
+          "base_name": "牛仔5",
+          "image_name": "Clip_008__牛仔5.png",
+          "json_name": "Clip_008__牛仔5.json",
+          "image_path": "dataset_v0.1/images/Clip_008__牛仔5.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_008__牛仔5.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 6,
+          "base_name": "牛仔6",
+          "image_name": "Clip_008__牛仔6.png",
+          "json_name": "Clip_008__牛仔6.json",
+          "image_path": "dataset_v0.1/images/Clip_008__牛仔6.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_008__牛仔6.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_009",
+      "clip_index": 9,
+      "frame_count": 6,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "蛋糕1",
+          "image_name": "Clip_009__蛋糕1.png",
+          "json_name": "Clip_009__蛋糕1.json",
+          "image_path": "dataset_v0.1/images/Clip_009__蛋糕1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_009__蛋糕1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "蛋糕2",
+          "image_name": "Clip_009__蛋糕2.png",
+          "json_name": "Clip_009__蛋糕2.json",
+          "image_path": "dataset_v0.1/images/Clip_009__蛋糕2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_009__蛋糕2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "蛋糕4",
+          "image_name": "Clip_009__蛋糕4.png",
+          "json_name": "Clip_009__蛋糕4.json",
+          "image_path": "dataset_v0.1/images/Clip_009__蛋糕4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_009__蛋糕4.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "蛋糕5",
+          "image_name": "Clip_009__蛋糕5.png",
+          "json_name": "Clip_009__蛋糕5.json",
+          "image_path": "dataset_v0.1/images/Clip_009__蛋糕5.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_009__蛋糕5.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 5,
+          "base_name": "蛋糕6",
+          "image_name": "Clip_009__蛋糕6.png",
+          "json_name": "Clip_009__蛋糕6.json",
+          "image_path": "dataset_v0.1/images/Clip_009__蛋糕6.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_009__蛋糕6.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 6,
+          "base_name": "蛋糕7",
+          "image_name": "Clip_009__蛋糕7.png",
+          "json_name": "Clip_009__蛋糕7.json",
+          "image_path": "dataset_v0.1/images/Clip_009__蛋糕7.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_009__蛋糕7.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_010",
+      "clip_index": 10,
+      "frame_count": 3,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "增值药水1",
+          "image_name": "Clip_010__增值药水1.png",
+          "json_name": "Clip_010__增值药水1.json",
+          "image_path": "dataset_v0.1/images/Clip_010__增值药水1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_010__增值药水1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "增值药水2",
+          "image_name": "Clip_010__增值药水2.png",
+          "json_name": "Clip_010__增值药水2.json",
+          "image_path": "dataset_v0.1/images/Clip_010__增值药水2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_010__增值药水2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "增值药水3",
+          "image_name": "Clip_010__增值药水3.png",
+          "json_name": "Clip_010__增值药水3.json",
+          "image_path": "dataset_v0.1/images/Clip_010__增值药水3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_010__增值药水3.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_011",
+      "clip_index": 11,
+      "frame_count": 6,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "小咪1",
+          "image_name": "Clip_011__小咪1.png",
+          "json_name": "Clip_011__小咪1.json",
+          "image_path": "dataset_v0.1/images/Clip_011__小咪1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_011__小咪1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "小咪2",
+          "image_name": "Clip_011__小咪2.png",
+          "json_name": "Clip_011__小咪2.json",
+          "image_path": "dataset_v0.1/images/Clip_011__小咪2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_011__小咪2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "小咪3",
+          "image_name": "Clip_011__小咪3.png",
+          "json_name": "Clip_011__小咪3.json",
+          "image_path": "dataset_v0.1/images/Clip_011__小咪3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_011__小咪3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "小咪4",
+          "image_name": "Clip_011__小咪4.png",
+          "json_name": "Clip_011__小咪4.json",
+          "image_path": "dataset_v0.1/images/Clip_011__小咪4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_011__小咪4.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 5,
+          "base_name": "小咪5",
+          "image_name": "Clip_011__小咪5.png",
+          "json_name": "Clip_011__小咪5.json",
+          "image_path": "dataset_v0.1/images/Clip_011__小咪5.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_011__小咪5.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 6,
+          "base_name": "小咪7",
+          "image_name": "Clip_011__小咪7.png",
+          "json_name": "Clip_011__小咪7.json",
+          "image_path": "dataset_v0.1/images/Clip_011__小咪7.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_011__小咪7.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_012",
+      "clip_index": 12,
+      "frame_count": 3,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "扫把1",
+          "image_name": "Clip_012__扫把1.png",
+          "json_name": "Clip_012__扫把1.json",
+          "image_path": "dataset_v0.1/images/Clip_012__扫把1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_012__扫把1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "扫把2",
+          "image_name": "Clip_012__扫把2.png",
+          "json_name": "Clip_012__扫把2.json",
+          "image_path": "dataset_v0.1/images/Clip_012__扫把2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_012__扫把2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "扫把3",
+          "image_name": "Clip_012__扫把3.png",
+          "json_name": "Clip_012__扫把3.json",
+          "image_path": "dataset_v0.1/images/Clip_012__扫把3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_012__扫把3.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_013",
+      "clip_index": 13,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "房间1",
+          "image_name": "Clip_013__房间1.png",
+          "json_name": "Clip_013__房间1.json",
+          "image_path": "dataset_v0.1/images/Clip_013__房间1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_013__房间1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "房间2",
+          "image_name": "Clip_013__房间2.png",
+          "json_name": "Clip_013__房间2.json",
+          "image_path": "dataset_v0.1/images/Clip_013__房间2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_013__房间2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "房间3",
+          "image_name": "Clip_013__房间3.png",
+          "json_name": "Clip_013__房间3.json",
+          "image_path": "dataset_v0.1/images/Clip_013__房间3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_013__房间3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "房间4",
+          "image_name": "Clip_013__房间4.png",
+          "json_name": "Clip_013__房间4.json",
+          "image_path": "dataset_v0.1/images/Clip_013__房间4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_013__房间4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_014",
+      "clip_index": 14,
+      "frame_count": 3,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "红鞋子1",
+          "image_name": "Clip_014__红鞋子1.png",
+          "json_name": "Clip_014__红鞋子1.json",
+          "image_path": "dataset_v0.1/images/Clip_014__红鞋子1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_014__红鞋子1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "红鞋子2",
+          "image_name": "Clip_014__红鞋子2.png",
+          "json_name": "Clip_014__红鞋子2.json",
+          "image_path": "dataset_v0.1/images/Clip_014__红鞋子2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_014__红鞋子2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "红鞋子3",
+          "image_name": "Clip_014__红鞋子3.png",
+          "json_name": "Clip_014__红鞋子3.json",
+          "image_path": "dataset_v0.1/images/Clip_014__红鞋子3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_014__红鞋子3.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_015",
+      "clip_index": 15,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "瓦斯1",
+          "image_name": "Clip_015__瓦斯1.png",
+          "json_name": "Clip_015__瓦斯1.json",
+          "image_path": "dataset_v0.1/images/Clip_015__瓦斯1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_015__瓦斯1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "瓦斯2",
+          "image_name": "Clip_015__瓦斯2.png",
+          "json_name": "Clip_015__瓦斯2.json",
+          "image_path": "dataset_v0.1/images/Clip_015__瓦斯2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_015__瓦斯2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "瓦斯3",
+          "image_name": "Clip_015__瓦斯3.png",
+          "json_name": "Clip_015__瓦斯3.json",
+          "image_path": "dataset_v0.1/images/Clip_015__瓦斯3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_015__瓦斯3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "瓦斯4",
+          "image_name": "Clip_015__瓦斯4.png",
+          "json_name": "Clip_015__瓦斯4.json",
+          "image_path": "dataset_v0.1/images/Clip_015__瓦斯4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_015__瓦斯4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_016",
+      "clip_index": 16,
+      "frame_count": 3,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "橱柜2",
+          "image_name": "Clip_016__橱柜2.png",
+          "json_name": "Clip_016__橱柜2.json",
+          "image_path": "dataset_v0.1/images/Clip_016__橱柜2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_016__橱柜2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "橱柜3",
+          "image_name": "Clip_016__橱柜3.png",
+          "json_name": "Clip_016__橱柜3.json",
+          "image_path": "dataset_v0.1/images/Clip_016__橱柜3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_016__橱柜3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "橱柜4",
+          "image_name": "Clip_016__橱柜4.png",
+          "json_name": "Clip_016__橱柜4.json",
+          "image_path": "dataset_v0.1/images/Clip_016__橱柜4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_016__橱柜4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_017",
+      "clip_index": 17,
+      "frame_count": 3,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "速成圣诞树1",
+          "image_name": "Clip_017__速成圣诞树1.png",
+          "json_name": "Clip_017__速成圣诞树1.json",
+          "image_path": "dataset_v0.1/images/Clip_017__速成圣诞树1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_017__速成圣诞树1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "速成圣诞树2",
+          "image_name": "Clip_017__速成圣诞树2.png",
+          "json_name": "Clip_017__速成圣诞树2.json",
+          "image_path": "dataset_v0.1/images/Clip_017__速成圣诞树2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_017__速成圣诞树2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "速成圣诞树3",
+          "image_name": "Clip_017__速成圣诞树3.png",
+          "json_name": "Clip_017__速成圣诞树3.json",
+          "image_path": "dataset_v0.1/images/Clip_017__速成圣诞树3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_017__速成圣诞树3.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_018",
+      "clip_index": 18,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "房子1",
+          "image_name": "Clip_018__房子1.png",
+          "json_name": "Clip_018__房子1.json",
+          "image_path": "dataset_v0.1/images/Clip_018__房子1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_018__房子1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "房子2",
+          "image_name": "Clip_018__房子2.png",
+          "json_name": "Clip_018__房子2.json",
+          "image_path": "dataset_v0.1/images/Clip_018__房子2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_018__房子2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "房子3",
+          "image_name": "Clip_018__房子3.png",
+          "json_name": "Clip_018__房子3.json",
+          "image_path": "dataset_v0.1/images/Clip_018__房子3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_018__房子3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "房子4",
+          "image_name": "Clip_018__房子4.png",
+          "json_name": "Clip_018__房子4.json",
+          "image_path": "dataset_v0.1/images/Clip_018__房子4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_018__房子4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_019",
+      "clip_index": 19,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "面包1",
+          "image_name": "Clip_019__面包1.png",
+          "json_name": "Clip_019__面包1.json",
+          "image_path": "dataset_v0.1/images/Clip_019__面包1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_019__面包1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "面包2",
+          "image_name": "Clip_019__面包2.png",
+          "json_name": "Clip_019__面包2.json",
+          "image_path": "dataset_v0.1/images/Clip_019__面包2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_019__面包2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "面包3",
+          "image_name": "Clip_019__面包3.png",
+          "json_name": "Clip_019__面包3.json",
+          "image_path": "dataset_v0.1/images/Clip_019__面包3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_019__面包3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "面包4",
+          "image_name": "Clip_019__面包4.png",
+          "json_name": "Clip_019__面包4.json",
+          "image_path": "dataset_v0.1/images/Clip_019__面包4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_019__面包4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_020",
+      "clip_index": 20,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 1,
+          "base_name": "相机1",
+          "image_name": "Clip_020__相机1.png",
+          "json_name": "Clip_020__相机1.json",
+          "image_path": "dataset_v0.1/images/Clip_020__相机1.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_020__相机1.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 2,
+          "base_name": "相机2",
+          "image_name": "Clip_020__相机2.png",
+          "json_name": "Clip_020__相机2.json",
+          "image_path": "dataset_v0.1/images/Clip_020__相机2.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_020__相机2.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 3,
+          "base_name": "相机3",
+          "image_name": "Clip_020__相机3.png",
+          "json_name": "Clip_020__相机3.json",
+          "image_path": "dataset_v0.1/images/Clip_020__相机3.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_020__相机3.json",
+          "image_exists": true,
+          "json_exists": true
+        },
+        {
+          "frame_index": 4,
+          "base_name": "相机4",
+          "image_name": "Clip_020__相机4.png",
+          "json_name": "Clip_020__相机4.json",
+          "image_path": "dataset_v0.1/images/Clip_020__相机4.png",
+          "json_path": "dataset_v0.1/annotations_processed/Clip_020__相机4.json",
+          "image_exists": true,
+          "json_exists": true
+        }
+      ]
+    }
+  ]
+}

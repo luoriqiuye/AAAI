@@ -1,0 +1,89 @@
+{
+  "clip_id": "Clip_008",
+  "prompt": "A stable world spanning an everyday neighborhood and interiors; the core objects are a small cowboy figure and a toy horse, with possible backgrounds including a classroom, a residential street, and a wooden-floor room, all in the same bright 2D anime style.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable world spanning an everyday neighborhood and interiors; the core objects are a small cowboy figure and a toy horse, with possible backgrounds including a classroom, a residential street, and a wooden-floor room, all in the same bright 2D anime style.",
+      "seed": 8043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_008",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_008/frame_0001.png",
+      "source_image_name": "Clip_008__牛仔1.png",
+      "source_json_name": "Clip_008__牛仔1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable world spanning an everyday neighborhood and interiors; the core objects are a small cowboy figure and a toy horse, with possible backgrounds including a classroom, a residential street, and a wooden-floor room, all in the same bright 2D anime style.",
+      "seed": 8044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_008",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_008/frame_0002.png",
+      "source_image_name": "Clip_008__牛仔2.png",
+      "source_json_name": "Clip_008__牛仔2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable world spanning an everyday neighborhood and interiors; the core objects are a small cowboy figure and a toy horse, with possible backgrounds including a classroom, a residential street, and a wooden-floor room, all in the same bright 2D anime style.",
+      "seed": 8045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_008",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_008/frame_0003.png",
+      "source_image_name": "Clip_008__牛仔3.png",
+      "source_json_name": "Clip_008__牛仔3.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable world spanning an everyday neighborhood and interiors; the core objects are a small cowboy figure and a toy horse, with possible backgrounds including a classroom, a residential street, and a wooden-floor room, all in the same bright 2D anime style.",
+      "seed": 8046,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_008",
+      "frame_index": 4,
+      "output_path": "outputs/gen_images/Clip_008/frame_0004.png",
+      "source_image_name": "Clip_008__牛仔4.png",
+      "source_json_name": "Clip_008__牛仔4.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable world spanning an everyday neighborhood and interiors; the core objects are a small cowboy figure and a toy horse, with possible backgrounds including a classroom, a residential street, and a wooden-floor room, all in the same bright 2D anime style.",
+      "seed": 8047,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_008",
+      "frame_index": 5,
+      "output_path": "outputs/gen_images/Clip_008/frame_0005.png",
+      "source_image_name": "Clip_008__牛仔5.png",
+      "source_json_name": "Clip_008__牛仔5.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A stable world spanning an everyday neighborhood and interiors; the core objects are a small cowboy figure and a toy horse, with possible backgrounds including a classroom, a residential street, and a wooden-floor room, all in the same bright 2D anime style.",
+      "seed": 8048,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_008",
+      "frame_index": 6,
+      "output_path": "outputs/gen_images/Clip_008/frame_0006.png",
+      "source_image_name": "Clip_008__牛仔6.png",
+      "source_json_name": "Clip_008__牛仔6.json"
+    }
+  ]
+}

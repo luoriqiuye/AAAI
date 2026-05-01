@@ -1,0 +1,63 @@
+{
+  "clip_id": "Clip_018",
+  "prompt": "A dilapidated wooden house in a barren countryside, standing on a small dirt rise surrounded by leafless trees, shrubs, and a pale sky; the doors and windows are simple and worn, and the environment is quiet, empty, and stable.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A dilapidated wooden house in a barren countryside, standing on a small dirt rise surrounded by leafless trees, shrubs, and a pale sky; the doors and windows are simple and worn, and the environment is quiet, empty, and stable.",
+      "seed": 18043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_018",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_018/frame_0001.png",
+      "source_image_name": "Clip_018__房子1.png",
+      "source_json_name": "Clip_018__房子1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A dilapidated wooden house in a barren countryside, standing on a small dirt rise surrounded by leafless trees, shrubs, and a pale sky; the doors and windows are simple and worn, and the environment is quiet, empty, and stable.",
+      "seed": 18044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_018",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_018/frame_0002.png",
+      "source_image_name": "Clip_018__房子2.png",
+      "source_json_name": "Clip_018__房子2.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A dilapidated wooden house in a barren countryside, standing on a small dirt rise surrounded by leafless trees, shrubs, and a pale sky; the doors and windows are simple and worn, and the environment is quiet, empty, and stable.",
+      "seed": 18045,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_018",
+      "frame_index": 3,
+      "output_path": "outputs/gen_images/Clip_018/frame_0003.png",
+      "source_image_name": "Clip_018__房子3.png",
+      "source_json_name": "Clip_018__房子3.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A dilapidated wooden house in a barren countryside, standing on a small dirt rise surrounded by leafless trees, shrubs, and a pale sky; the doors and windows are simple and worn, and the environment is quiet, empty, and stable.",
+      "seed": 18046,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_018",
+      "frame_index": 4,
+      "output_path": "outputs/gen_images/Clip_018/frame_0004.png",
+      "source_image_name": "Clip_018__房子4.png",
+      "source_json_name": "Clip_018__房子4.json"
+    }
+  ]
+}

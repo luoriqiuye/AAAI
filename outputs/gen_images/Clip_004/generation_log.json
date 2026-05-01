@@ -1,0 +1,37 @@
+{
+  "clip_id": "Clip_004",
+  "prompt": "A Japanese-style room with green flooring and pale walls as a stable background; the central object is a small light-wood tengu block with simple wood grain and a blocky shape, rendered in a flat cartoon anime style.",
+  "model_mode": "mock",
+  "model_name": "mock",
+  "base_seed": 42,
+  "width": 128,
+  "height": 128,
+  "frames": [
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A Japanese-style room with green flooring and pale walls as a stable background; the central object is a small light-wood tengu block with simple wood grain and a blocky shape, rendered in a flat cartoon anime style.",
+      "seed": 4043,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_004",
+      "frame_index": 1,
+      "output_path": "outputs/gen_images/Clip_004/frame_0001.png",
+      "source_image_name": "Clip_004__天狗1.png",
+      "source_json_name": "Clip_004__天狗1.json"
+    },
+    {
+      "model_mode": "mock",
+      "model_name": "mock",
+      "prompt": "A Japanese-style room with green flooring and pale walls as a stable background; the central object is a small light-wood tengu block with simple wood grain and a blocky shape, rendered in a flat cartoon anime style.",
+      "seed": 4044,
+      "width": 128,
+      "height": 128,
+      "clip_id": "Clip_004",
+      "frame_index": 2,
+      "output_path": "outputs/gen_images/Clip_004/frame_0002.png",
+      "source_image_name": "Clip_004__天狗2.png",
+      "source_json_name": "Clip_004__天狗2.json"
+    }
+  ]
+}
